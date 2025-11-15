@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(52, 52, 52);
+}
+
+img {
+    max-width: 10vw;
+    max-height: auto;
+}
+
+.px30 {
+    max-width: 5vw;
+    max-height: auto;
+}
+
+.px30:hover {
+    border: 0.1vw solid rgb(136, 174, 255) ;
+    box-shadow: rgb(136, 174, 255) 2vw ;
+}
+
+.chosen {
+    background-color: aqua;
+}
+
+.hidden {
+    background-color: black;
+}
+
+#reset {
+    background-color: red;
+    color: white;
+}
+
+#guess {
+    background-color: gold;
+    color: white;
+}
+
+#solo {
+    background-color: thistle;
+    color: white;
+}
+
+#reset:hover {
+    background-color: rgb(146, 0, 0);
+}
+
+#guess:hover {
+    background-color: rgb(177, 151, 0);
+}
+
+#solo:hover{
+    background-color: rgb(175, 154, 175);
+}
+
+.guessing:hover {
+    border: 0.1vw solid gold;
+}
